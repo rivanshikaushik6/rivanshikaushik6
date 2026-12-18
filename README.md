@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hey, I'm Rivanshi! 👋💗
 
-<!--
-**rivanshikaushik6/rivanshikaushik6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student  
+💻 Interested in Software Development, Python, AI/ML and Backend Development.
 
-Here are some ideas to get you started:
+## 🌸 About Me
+- Currently pursuing B.Tech in Computer Science Engineering.
+- Learning by building real-world projects.
+- Exploring Python, data analytics and backend technologies.
+- Interested in creating practical solutions through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Languages:** Python, C, HTML, CSS, JavaScript
+- **Frameworks:** Streamlit, FastAPI
+- **Libraries:** Pandas, Plotly
+- **Database:** MySQL, PostgreSQL
+- **Tools:** Git, GitHub, VS Code
+
+## 🚀 Featured Project
+
+### [SkillGraph AI](https://github.com/rivanshikaushik6/SkillGraph-AI)
+An AI-inspired skill demand analysis platform that explores job-market skills and generates personalized learning roadmaps.
+
+**Built with:** Python, Streamlit, Pandas and Plotly.
+
+## 🌷 Current Goals
+- Improve my problem-solving skills.
+- Build more Python and AI projects.
+- Explore backend and DevOps technologies.
+- Contribute to interesting projects.
+
+---
+
+✨ *Learning, building and growing one project at a time.*
